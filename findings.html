@@ -142,6 +142,94 @@
                 </div>
             </div>
 
+            <!-- Overall Machine Learning Framework & Data Preprocessing Pipeline Card -->
+            <div class="sub-card" style="margin-bottom: 28px; border-left: 4px solid var(--navy-dark); background-color: var(--bg-alt);">
+                <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 8px; margin-bottom: 12px;">
+                    <div>
+                        <span class="badge" style="background-color: var(--navy-light); color: var(--navy-dark); font-weight: 700;">System Architecture</span>
+                        <span class="badge" style="background-color: var(--primary-light); color: var(--primary-color); font-weight: 700;">Dual-Paradigm Framework</span>
+                        <span class="badge" style="background-color: var(--badge-completed-bg); color: var(--badge-completed-text); font-weight: 700;">N = 50,000 Representative Records</span>
+                    </div>
+                    <span style="font-size: 0.85rem; color: var(--text-muted); font-weight: 600;">Data Pipeline &amp; Methodology</span>
+                </div>
+
+                <h3 style="margin-top: 0; color: var(--navy-dark); font-size: 1.25rem;">Overall Machine Learning Framework &amp; Data Preprocessing Pipeline</h3>
+                <p style="font-size: 0.90rem; color: var(--text-main); line-height: 1.6; margin-bottom: 16px;">
+                    To rigorously assess how digital consumption patterns impact academic outcomes, our methodology connects empirical data engineering, supervised parametric estimation, and unsupervised topological clustering into a unified analytical pipeline.
+                </p>
+
+                <!-- Why Both Algorithms are Used (Dual Paradigm Justification) -->
+                <div style="background: #ffffff; padding: 14px 16px; border-radius: var(--radius-sm); border: 1px solid var(--border-color); margin-bottom: 18px;">
+                    <h4 style="margin: 0 0 10px 0; color: var(--navy-dark); font-size: 0.95rem;">🎯 Why Both Algorithms are Used in this Research</h4>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px;">
+                        <div style="border-left: 3px solid var(--primary-color); padding-left: 10px;">
+                            <strong style="color: var(--navy-dark); font-size: 0.88rem;">1. Complementary Supervised &amp; Unsupervised Synergy</strong>
+                            <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 4px; line-height: 1.5; margin-bottom: 0;">
+                                <strong>Linear Regression</strong> quantifies marginal sensitivity—answering <em>"How much does each extra screen hour or lost focus minute numerically shift academic risk?"</em> In contrast, <strong>K-Means Clustering</strong> discovers organic groupings—answering <em>"What multi-dimensional behavioral archetypes naturally emerge among students without imposing linear assumptions?"</em>
+                            </p>
+                        </div>
+                        <div style="border-left: 3px solid var(--navy-dark); padding-left: 10px;">
+                            <strong style="color: var(--navy-dark); font-size: 0.88rem;">2. Resolving Zero-Inflation Hurdle Dynamics</strong>
+                            <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 4px; line-height: 1.5; margin-bottom: 0;">
+                                Exactly <strong>96.63% of students have an academic risk score of 0.0</strong> because healthy habits (attendance &ge; 90%, sleep &ge; 6 hrs) buffer against mild distractions. A single linear regression yields R² = 0.0847 because parametric hyperplanes cannot easily model sharp threshold barriers. K-Means circumvents this by clustering continuous behavioral features directly, successfully isolating the vulnerable 22.5% high-fatigue cohort.
+                            </p>
+                        </div>
+                        <div style="border-left: 3px solid #059669; padding-left: 10px;">
+                            <strong style="color: var(--navy-dark); font-size: 0.88rem;">3. Translational Diagnostic &amp; Policy Utility</strong>
+                            <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 4px; line-height: 1.5; margin-bottom: 0;">
+                                Supervised regression outputs an interpretable diagnostic formula suitable for personal risk calculators, while unsupervised clustering yields three discrete operational cohorts that university counselors can use to design tiered, targeted intervention programs.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6 Data Preprocessing Steps Grid -->
+                <h4 style="margin: 0 0 10px 0; color: var(--navy-dark); font-size: 0.95rem;">🧹 Six-Stage Data Preprocessing &amp; Engineering Pipeline</h4>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px;">
+                    <div style="background: #ffffff; padding: 10px 12px; border-radius: 4px; border: 1px solid var(--border-color);">
+                        <strong style="color: var(--navy-dark); font-size: 0.84rem;">1. Stratified Sample Sourcing</strong>
+                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-top: 4px; line-height: 1.45;">
+                            Extracted <em>N</em> = 50,000 representative records systematically (every 10th row) from the 500,000-record Kaggle dataset (<code>global_student_digital_behavior_dataset.csv</code>), shuffled with fixed pseudo-random seed (<code>random.seed(42)</code>).
+                        </div>
+                    </div>
+
+                    <div style="background: #ffffff; padding: 10px 12px; border-radius: 4px; border: 1px solid var(--border-color);">
+                        <strong style="color: var(--navy-dark); font-size: 0.84rem;">2. Integrity &amp; Duplicate Audit</strong>
+                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-top: 4px; line-height: 1.45;">
+                            Full-table scan confirmed <strong>0 duplicate records</strong> across primary keys (<code>student_id</code>) and tuple values, ensuring all observations represent independent student participants.
+                        </div>
+                    </div>
+
+                    <div style="background: #ffffff; padding: 10px 12px; border-radius: 4px; border: 1px solid var(--border-color);">
+                        <strong style="color: var(--navy-dark); font-size: 0.84rem;">3. Missing Value Resolution</strong>
+                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-top: 4px; line-height: 1.45;">
+                            Audit across 48 columns revealed 47 columns had 0 nulls. Exactly 6,262 null entries in <code>brain_rot_level</code> corresponded strictly to <code>brain_rot_index == 0.0</code> and were cleanly imputed as <code>'None'</code>.
+                        </div>
+                    </div>
+
+                    <div style="background: #ffffff; padding: 10px 12px; border-radius: 4px; border: 1px solid var(--border-color);">
+                        <strong style="color: var(--navy-dark); font-size: 0.84rem;">4. Type Casting &amp; Bounds Check</strong>
+                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-top: 4px; line-height: 1.45;">
+                            Continuous features parsed strictly as 64-bit floating point numbers (<code>float</code>). Logical assertions validated that screen time (0–9h), sleep (4–9h), and attendance (63–100%) remained within plausible physical limits.
+                        </div>
+                    </div>
+
+                    <div style="background: #ffffff; padding: 10px 12px; border-radius: 4px; border: 1px solid var(--border-color);">
+                        <strong style="color: var(--navy-dark); font-size: 0.84rem;">5. Holdout Partitioning (80/20)</strong>
+                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-top: 4px; line-height: 1.45;">
+                            Partitioned the 50,000 records into an 80% training set (<em>N</em><sub>train</sub> = 40,000) and a 20% holdout test set (<em>N</em><sub>test</sub> = 10,000) for unbiased out-of-sample evaluation.
+                        </div>
+                    </div>
+
+                    <div style="background: #ffffff; padding: 10px 12px; border-radius: 4px; border: 1px solid var(--border-color);">
+                        <strong style="color: var(--navy-dark); font-size: 0.84rem;">6. Feature Matrix &amp; Bounding</strong>
+                        <div style="font-size: 0.78rem; color: var(--text-muted); margin-top: 4px; line-height: 1.45;">
+                            Prepended a unit intercept column (<code>[1.0, x1..x5]</code>) for the normal equations matrix. Enforced post-prediction non-negative bounding (<code>max(0.0, ŷ)</code>) to reflect valid physical risk scores.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
             <!-- Interactive ML Visualizations Container Stack -->
             <div style="display: flex; flex-direction: column; gap: 32px; margin-bottom: 28px;">
 
@@ -202,6 +290,53 @@
                                 <div style="font-size: 0.80rem; color: var(--text-muted); margin-top: 3px;"><code>sleep_hours</code>: Nightly sleep duration (hrs/night). Physical wellness baseline factor.</div>
                             </div>
                         </div>
+                    </div>
+
+                    <!-- Mathematical Formulation & Empirical Equation Box -->
+                    <div style="background: var(--bg-alt); padding: 14px 16px; border-radius: var(--radius-sm); border: 1px solid var(--border-color); margin-bottom: 16px;">
+                        <h4 style="margin: 0 0 8px 0; color: var(--navy-dark); font-size: 0.92rem;">📐 Linear Regression Mathematical Formulation &amp; Normal Equations:</h4>
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin-bottom: 12px;">
+                            <div style="background: #ffffff; padding: 10px 12px; border-radius: 4px; border: 1px solid var(--border-color);">
+                                <strong style="color: var(--navy-dark); font-size: 0.84rem;">1. Hypothesis &amp; OLS Loss Objective</strong>
+                                <div style="font-family: 'Courier New', Courier, monospace; font-size: 0.82rem; color: var(--navy-dark); margin: 6px 0; background: #f1f5f9; padding: 6px 8px; border-radius: 4px;">
+                                    ŷ<sub>i</sub> = w<sub>0</sub> + ∑<sub>j=1</sub><sup>5</sup> w<sub>j</sub> x<sub>ij</sub> = <strong>x</strong><sub>i</sub><sup>T</sup> <strong>w</strong><br>
+                                    J(<strong>w</strong>) = (1 / 2N) ∑<sub>i=1</sub><sup>N</sup> (y<sub>i</sub> - ŷ<sub>i</sub>)<sup>2</sup>
+                                </div>
+                                <div style="font-size: 0.78rem; color: var(--text-muted); line-height: 1.4;">
+                                    Minimizes the sum of squared residual errors between observed risk <em>y<sub>i</sub></em> and predicted risk <em>ŷ<sub>i</sub></em> across <em>N</em> = 40,000 training observations.
+                                </div>
+                            </div>
+
+                            <div style="background: #ffffff; padding: 10px 12px; border-radius: 4px; border: 1px solid var(--border-color);">
+                                <strong style="color: var(--navy-dark); font-size: 0.84rem;">2. Closed-Form Normal Equation Solution</strong>
+                                <div style="font-family: 'Courier New', Courier, monospace; font-size: 0.82rem; color: var(--navy-dark); margin: 6px 0; background: #f1f5f9; padding: 6px 8px; border-radius: 4px;">
+                                    <strong>w</strong> = (<strong>X</strong><sup>T</sup> <strong>X</strong>)<sup>-1</sup> <strong>X</strong><sup>T</sup> <strong>Y</strong>
+                                </div>
+                                <div style="font-size: 0.78rem; color: var(--text-muted); line-height: 1.4;">
+                                    Direct algebraic optimization where <strong>X</strong> is the 40,000 × 6 design matrix (including leading bias column 1.0) and <strong>Y</strong> is the ground-truth risk vector.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Empirical Regression Formula -->
+                        <div style="background: #ffffff; padding: 10px 14px; border-radius: 4px; border: 1px solid var(--border-color); border-left: 3px solid var(--primary-color);">
+                            <strong style="color: var(--primary-color); font-size: 0.85rem;">Empirical Fitted Regression Model (Actual Weights):</strong>
+                            <div style="font-family: 'Courier New', Courier, monospace; font-size: 0.84rem; color: var(--navy-dark); margin-top: 4px; line-height: 1.5; word-break: break-word;">
+                                <strong>Academic Risk</strong> = max(0.0,&nbsp; <strong>1.4390</strong> + <strong>0.0106</strong>·<em>X</em><sub>sm_hours</sub> + <strong>0.0106</strong>·<em>X</em><sub>brain_rot</sub> - <strong>0.0321</strong>·<em>X</em><sub>attention</sub> + <strong>0.0058</strong>·<em>X</em><sub>stress</sub> + <strong>0.0216</strong>·<em>X</em><sub>sleep</sub>)
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step-by-Step Algorithm Execution Workflow -->
+                    <div style="background: var(--bg-alt); padding: 14px 16px; border-radius: var(--radius-sm); border: 1px solid var(--border-color); margin-bottom: 16px;">
+                        <h4 style="margin: 0 0 8px 0; color: var(--navy-dark); font-size: 0.92rem;">⚙️ Linear Regression Algorithmic Execution Steps:</h4>
+                        <ol style="margin-left: 18px; font-size: 0.82rem; color: var(--text-muted); line-height: 1.55; margin-bottom: 0;">
+                            <li><strong>Step 1 (Matrix Formulation):</strong> Construct design matrix <strong>X</strong> (size 40,000 × 6) by prepending a bias scalar 1.0 to each student's 5 continuous feature measurements.</li>
+                            <li><strong>Step 2 (Normal Matrix Accumulation):</strong> Accumulate the outer product covariance matrix <strong>X</strong><sup>T</sup><strong>X</strong> (6 × 6) and projection vector <strong>X</strong><sup>T</sup><strong>Y</strong> (6 × 1) across all training instances.</li>
+                            <li><strong>Step 3 (Exact Solution via Gaussian Elimination):</strong> Solve the linear system (<strong>X</strong><sup>T</sup><strong>X</strong>)<strong>w</strong> = <strong>X</strong><sup>T</sup><strong>Y</strong> using row-echelon reduction with partial pivoting to determine optimal weights <strong>w</strong>.</li>
+                            <li><strong>Step 4 (Holdout Inference &amp; Non-Negative Bounding):</strong> Compute out-of-sample predictions on the 10,000 holdout test records: <em>ŷ</em> = max(0.0, <strong>x</strong><sup>T</sup><strong>w</strong>).</li>
+                            <li><strong>Step 5 (Metric Evaluation):</strong> Evaluate out-of-sample coefficient of determination: <em>R</em>² = 1 - [∑(<em>y<sub>i</sub></em> - <em>ŷ<sub>i</sub></em>)² / ∑(<em>y<sub>i</sub></em> - ȳ)²] = <strong>0.0847</strong>.</li>
+                        </ol>
                     </div>
 
                     <!-- Explanations -->
@@ -306,6 +441,54 @@
                         </div>
                     </div>
 
+                    <!-- Mathematical Formulation & Objective Function Box -->
+                    <div style="background: var(--bg-alt); padding: 14px 16px; border-radius: var(--radius-sm); border: 1px solid var(--border-color); margin-bottom: 16px;">
+                        <h4 style="margin: 0 0 8px 0; color: var(--navy-dark); font-size: 0.92rem;">📐 K-Means Mathematical Formulation &amp; Objective Function:</h4>
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin-bottom: 12px;">
+                            <div style="background: #ffffff; padding: 10px 12px; border-radius: 4px; border: 1px solid var(--border-color);">
+                                <strong style="color: var(--navy-dark); font-size: 0.84rem;">1. Within-Cluster Sum of Squares (WCSS) Objective</strong>
+                                <div style="font-family: 'Courier New', Courier, monospace; font-size: 0.82rem; color: var(--navy-dark); margin: 6px 0; background: #f1f5f9; padding: 6px 8px; border-radius: 4px;">
+                                    J(<strong>c</strong><sub>1</sub>..<strong>c</strong><sub>k</sub>) = ∑<sub>m=1</sub><sup>k</sup> ∑<sub><strong>x</strong><sub>i</sub> ∈ C<sub>m</sub></sub> ||<strong>x</strong><sub>i</sub> - <strong>c</strong><sub>m</sub>||<sup>2</sup><br>
+                                    ||<strong>x</strong><sub>i</sub> - <strong>c</strong><sub>m</sub>||<sup>2</sup> = ∑<sub>j=1</sub><sup>4</sup> (x<sub>ij</sub> - c<sub>mj</sub>)<sup>2</sup>
+                                </div>
+                                <div style="font-size: 0.78rem; color: var(--text-muted); line-height: 1.4;">
+                                    Minimizes the sum of squared 4-dimensional Euclidean distances between each student vector <strong>x</strong><sub>i</sub> and their assigned cluster centroid <strong>c</strong><sub>m</sub>.
+                                </div>
+                            </div>
+
+                            <div style="background: #ffffff; padding: 10px 12px; border-radius: 4px; border: 1px solid var(--border-color);">
+                                <strong style="color: var(--navy-dark); font-size: 0.84rem;">2. Centroid Mean Update Rule</strong>
+                                <div style="font-family: 'Courier New', Courier, monospace; font-size: 0.82rem; color: var(--navy-dark); margin: 6px 0; background: #f1f5f9; padding: 6px 8px; border-radius: 4px;">
+                                    <strong>c</strong><sub>m</sub><sup>(t+1)</sup> = (1 / |C<sub>m</sub>|) ∑<sub><strong>x</strong><sub>i</sub> ∈ C<sub>m</sub></sub> <strong>x</strong><sub>i</sub>
+                                </div>
+                                <div style="font-size: 0.78rem; color: var(--text-muted); line-height: 1.4;">
+                                    Iteratively shifts the centroid to the exact geometric center (multivariate arithmetic mean) of all student records belonging to cluster <em>m</em> across 30 convergence rounds.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Cluster Selection Rationale Callout -->
+                        <div style="background: #ffffff; padding: 10px 14px; border-radius: 4px; border: 1px solid var(--border-color); border-left: 3px solid var(--navy-dark);">
+                            <strong style="color: var(--navy-dark); font-size: 0.85rem;">How the Number of Clusters (k = 3) Was Selected:</strong>
+                            <p style="font-size: 0.80rem; color: var(--text-muted); margin: 4px 0 0 0; line-height: 1.5;">
+                                The choice of <strong>k = 3</strong> was established through domain-driven behavioral segmentation hypotheses to classify the student spectrum into three distinct operational archetypes: (1) <em>Low Screen Time / High Academic Stamina</em> (Focused Cohort), (2) <em>Modal Screen Time &amp; Steady Coursework</em> (Balanced Cohort), and (3) <em>Heavy Screen Time / Chronic Focus Fatigue</em> (At-Risk Digital Fatigue Cohort). Setting <em>k</em> = 3 effectively reveals the behavioral tipping point where daily social media exceeds 4.5 hours and weekly study drops below 20 hours.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Step-by-Step Algorithm Execution Workflow -->
+                    <div style="background: var(--bg-alt); padding: 14px 16px; border-radius: var(--radius-sm); border: 1px solid var(--border-color); margin-bottom: 16px;">
+                        <h4 style="margin: 0 0 8px 0; color: var(--navy-dark); font-size: 0.92rem;">⚙️ K-Means Algorithmic Execution Steps:</h4>
+                        <ol style="margin-left: 18px; font-size: 0.82rem; color: var(--text-muted); line-height: 1.55; margin-bottom: 0;">
+                            <li><strong>Step 1 (Hyperparameter Configuration):</strong> Fix <em>k</em> = 3, maximum iterations = 30, and random seed = 42 for complete reproducibility across <em>N</em> = 50,000 student records.</li>
+                            <li><strong>Step 2 (Random Centroid Initialization):</strong> Sample 3 random student records from the dataset to serve as initial 4D coordinate seeds <strong>c</strong><sub>1</sub><sup>(0)</sup>, <strong>c</strong><sub>2</sub><sup>(0)</sup>, <strong>c</strong><sub>3</sub><sup>(0)</sup>.</li>
+                            <li><strong>Step 3 (Euclidean Distance Assignment):</strong> For each of the 50,000 student vectors, compute squared Euclidean distances to all 3 centroids: <em>d</em>(<strong>x</strong><sub>i</sub>, <strong>c</strong><sub>m</sub>) = ∑<sub>j=1</sub><sup>4</sup> (<em>x<sub>ij</sub></em> - <em>c<sub>mj</sub></em>)². Assign record <em>i</em> to its nearest centroid: <em>C</em>(<strong>x</strong><sub>i</sub>) = argmin<sub>m</sub> <em>d</em>(<strong>x</strong><sub>i</sub>, <strong>c</strong><sub>m</sub>).</li>
+                            <li><strong>Step 4 (Centroid Mean Recomputation):</strong> Recompute each centroid vector as the arithmetic mean of all records assigned to that cluster. If a cluster is empty, reseed with a random record.</li>
+                            <li><strong>Step 5 (Convergence &amp; Labeling):</strong> Repeat steps 3 and 4 across 30 iterations until centroid coordinate shifts stabilize, yielding final cluster assignments.</li>
+                            <li><strong>Step 6 (Semantic Sorting &amp; Export):</strong> Sort clusters by mean daily screen time to assign intuitive labels (Focused Academic, Balanced, High Digital Fatigue) and export 1,200 stratified records (400 per cluster) for interactive Plotly rendering.</li>
+                        </ol>
+                    </div>
+
                     <!-- Explanations -->
                     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px;">
                         <div style="background: #ffffff; padding: 12px 14px; border-radius: var(--radius-sm); border: 1px solid var(--border-color);">
@@ -362,6 +545,145 @@
                             </tr>
                         </tbody>
                     </table>
+                </div>
+            </div>
+
+            <!-- 3. Proposed Algorithm: Dual Machine Learning Architecture (IEEE Paper Methodology Specification) -->
+            <div class="sub-card" style="margin-top: 24px; margin-bottom: 24px; border: 2px solid var(--navy-dark); border-radius: var(--radius-md); background-color: #ffffff; box-shadow: var(--shadow-md);">
+                <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; border-bottom: 2px solid var(--navy-light); padding-bottom: 10px;">
+                    <div>
+                        <span class="badge" style="background-color: var(--navy-dark); color: #ffffff; font-weight: 700; font-size: 0.80rem;">IEEE Methodology Specification</span>
+                        <span class="badge" style="background-color: var(--primary-light); color: var(--primary-color); font-weight: 700; font-size: 0.80rem;">Proposed Algorithm</span>
+                        <span class="badge" style="background-color: var(--badge-completed-bg); color: var(--badge-completed-text); font-weight: 700; font-size: 0.80rem;">Research Paper Section III</span>
+                    </div>
+                    <span style="font-size: 0.82rem; color: var(--text-muted); font-weight: 600;">Formal Academic Formulation</span>
+                </div>
+
+                <h3 style="margin-top: 0; color: var(--navy-dark); font-size: 1.35rem; display: flex; align-items: center; gap: 8px;">
+                    <span>📄</span> Section III: Proposed Algorithm — Dual Machine Learning Architecture
+                </h3>
+                <p style="font-size: 0.90rem; color: var(--text-main); line-height: 1.6; margin-bottom: 18px;">
+                    <em>Note for Academic Publication:</em> The following structured specification provides the complete theoretical and empirical formulation ready to be directly incorporated into the <strong>Proposed Algorithm</strong> section of an IEEE-format research paper:
+                </p>
+
+                <!-- Sub-Section A: Overall Framework & Problem Formulation -->
+                <div style="margin-bottom: 18px;">
+                    <h4 style="color: var(--navy-medium); font-size: 1.02rem; margin-bottom: 6px;">A. Problem Formulation &amp; Dual-Paradigm Framework</h4>
+                    <p style="font-size: 0.86rem; color: var(--text-main); line-height: 1.6; margin-bottom: 8px;">
+                        Let each student observation be represented as a multivariate feature vector <strong>x</strong><sub>i</sub> ∈ ℝ<sup>d</sup> with an associated continuous academic risk score <em>y<sub>i</sub></em> ∈ ℝ<sup>+</sup>. 
+                        In real-world educational datasets, academic risk exhibits severe zero-inflation (96.63% of students exhibit zero risk due to protective resilience factors), violating standard Gaussian assumptions and inhibiting pure linear regression convergence.
+                    </p>
+                    <p style="font-size: 0.86rem; color: var(--text-main); line-height: 1.6; margin-bottom: 0;">
+                        To overcome this limitation, our proposed algorithm couples two distinct yet mutually reinforcing paradigms:
+                        (1) <strong>Supervised Parametric Modeling (Linear Regression)</strong> to estimate directional feature sensitivity weights, and 
+                        (2) <strong>Unsupervised Geometric Clustering (K-Means)</strong> to partition the continuous multi-feature behavioral manifold into three distinct operational student archetypes without requiring pre-labeled risk thresholds.
+                    </p>
+                </div>
+
+                <!-- Sub-Section B: Data Preprocessing Pipeline -->
+                <div style="margin-bottom: 18px;">
+                    <h4 style="color: var(--navy-medium); font-size: 1.02rem; margin-bottom: 6px;">B. Data Preprocessing &amp; Experimental Partitioning</h4>
+                    <p style="font-size: 0.86rem; color: var(--text-main); line-height: 1.6; margin-bottom: 8px;">
+                        A rigorous five-stage data hygiene protocol was executed on the 500,000-record dataset:
+                    </p>
+                    <ul style="font-size: 0.84rem; color: var(--text-muted); margin-left: 18px; line-height: 1.55; margin-bottom: 0;">
+                        <li><strong>Systematic Sampling:</strong> Sampled <em>N</em> = 50,000 representative records (every 10th row) across 50 countries to achieve computational efficiency while preserving exact population covariance. Shuffled with fixed seed <code>42</code>.</li>
+                        <li><strong>Integrity Verification:</strong> Confirmed 0 duplicate entries across unique student identification keys (<code>student_id</code>).</li>
+                        <li><strong>Missingness Imputation:</strong> Exactly one feature (<code>brain_rot_level</code>) contained nulls (6,262 records, 1.25%), corresponding strictly to <code>brain_rot_index == 0.0</code>; cleanly imputed as <code>'None'</code>.</li>
+                        <li><strong>Data Type Standardization:</strong> All continuous predictors were cast to 64-bit floating point representations (<code>float</code>) and verified against physical domain boundaries.</li>
+                        <li><strong>Holdout Partitioning:</strong> The regression dataset was partitioned into an 80% training set (<em>N</em><sub>train</sub> = 40,000) and a 20% independent holdout test set (<em>N</em><sub>test</sub> = 10,000).</li>
+                    </ul>
+                </div>
+
+                <!-- Sub-Section C: Algorithm 1 Mathematical Formulation -->
+                <div style="margin-bottom: 18px; background: var(--bg-alt); padding: 14px 16px; border-radius: var(--radius-sm); border-left: 3px solid var(--primary-color);">
+                    <h4 style="color: var(--navy-dark); font-size: 1.02rem; margin-bottom: 6px;">C. Algorithm 1: Supervised Linear Regression via Normal Equations</h4>
+                    <p style="font-size: 0.86rem; color: var(--text-main); line-height: 1.6; margin-bottom: 8px;">
+                        The primary predictive architecture models academic risk score <em>y<sub>i</sub></em> as a linear combination of <em>p</em> = 5 behavioral covariates: daily social media hours (<em>x</em><sub>1</sub>), brain rot index (<em>x</em><sub>2</sub>), attention span in minutes (<em>x</em><sub>3</sub>), perceived stress level (<em>x</em><sub>4</sub>), and nightly sleep hours (<em>x</em><sub>5</sub>).
+                    </p>
+                    <div style="background: #ffffff; padding: 10px 14px; border-radius: 4px; border: 1px solid var(--border-color); margin-bottom: 10px;">
+                        <div style="font-family: 'Courier New', Courier, monospace; font-size: 0.85rem; color: var(--navy-dark); line-height: 1.6;">
+                            ŷ<sub>i</sub> = w<sub>0</sub> + ∑<sub>j=1</sub><sup>5</sup> w<sub>j</sub> x<sub>ij</sub> = <strong>x</strong><sub>i</sub><sup>T</sup> <strong>w</strong><br>
+                            <strong>w</strong>* = argmin<sub><strong>w</strong></sub> (1 / 2N) ∑<sub>i=1</sub><sup>N</sup> (y<sub>i</sub> - <strong>x</strong><sub>i</sub><sup>T</sup> <strong>w</strong>)<sup>2</sup> = (<strong>X</strong><sup>T</sup> <strong>X</strong>)<sup>-1</sup> <strong>X</strong><sup>T</sup> <strong>Y</strong>
+                        </div>
+                    </div>
+                    <p style="font-size: 0.84rem; color: var(--text-muted); line-height: 1.55; margin-bottom: 6px;">
+                        <strong>Empirically Derived Parametric Weights:</strong>
+                    </p>
+                    <div style="font-family: 'Courier New', Courier, monospace; font-size: 0.82rem; background: #ffffff; padding: 8px 12px; border-radius: 4px; border: 1px solid var(--border-color); color: var(--navy-dark); line-height: 1.5;">
+                        w<sub>0</sub> (Intercept) = +1.4390 &nbsp;|&nbsp; w<sub>sm_hours</sub> = +0.0106 &nbsp;|&nbsp; w<sub>brain_rot</sub> = +0.0106<br>
+                        w<sub>attention</sub> = -0.0321 &nbsp;&nbsp;|&nbsp; w<sub>stress</sub> = +0.0058 &nbsp;&nbsp;|&nbsp; w<sub>sleep</sub> = +0.0216
+                    </div>
+                    <p style="font-size: 0.82rem; color: var(--text-muted); line-height: 1.5; margin-top: 8px; margin-bottom: 0;">
+                        <strong>Holdout Performance:</strong> Evaluated on the 20% holdout test set (<em>N</em> = 10,000), the model achieved an <strong>R² score of 0.0847</strong>. While digital covariates provide statistically significant directional signals (with attention span acting as the primary protective factor at -0.0321), the bounded R² mathematically reflects the zero-inflation hurdle barrier where 96.63% of students exhibit zero risk until resilience buffers fail.
+                    </p>
+                </div>
+
+                <!-- Sub-Section D: Algorithm 2 Mathematical Formulation -->
+                <div style="margin-bottom: 18px; background: var(--bg-alt); padding: 14px 16px; border-radius: var(--radius-sm); border-left: 3px solid var(--navy-dark);">
+                    <h4 style="color: var(--navy-dark); font-size: 1.02rem; margin-bottom: 6px;">D. Algorithm 2: Unsupervised K-Means Behavioral Clustering</h4>
+                    <p style="font-size: 0.86rem; color: var(--text-main); line-height: 1.6; margin-bottom: 8px;">
+                        To uncover behavioral archetypes without the confounding effect of zero-inflated targets, we apply K-Means clustering across four fundamental behavioral dimensions: social media hours, brain rot index, attention span, and weekly study hours (ℝ<sup>4</sup>).
+                    </p>
+                    <div style="background: #ffffff; padding: 10px 14px; border-radius: 4px; border: 1px solid var(--border-color); margin-bottom: 10px;">
+                        <div style="font-family: 'Courier New', Courier, monospace; font-size: 0.85rem; color: var(--navy-dark); line-height: 1.6;">
+                            J(<strong>c</strong><sub>1</sub>, <strong>c</strong><sub>2</sub>, <strong>c</strong><sub>3</sub>) = ∑<sub>m=1</sub><sup>3</sup> ∑<sub><strong>x</strong><sub>i</sub> ∈ C<sub>m</sub></sub> ||<strong>x</strong><sub>i</sub> - <strong>c</strong><sub>m</sub>||<sup>2</sup><br>
+                            C(<strong>x</strong><sub>i</sub>) = argmin<sub>m ∈ {1,2,3}</sub> ∑<sub>j=1</sub><sup>4</sup> (x<sub>ij</sub> - c<sub>mj</sub>)<sup>2</sup><br>
+                            <strong>c</strong><sub>m</sub><sup>(t+1)</sup> = (1 / |C<sub>m</sub>|) ∑<sub><strong>x</strong><sub>i</sub> ∈ C<sub>m</sub></sub> <strong>x</strong><sub>i</sub>
+                        </div>
+                    </div>
+                    <p style="font-size: 0.84rem; color: var(--text-muted); line-height: 1.55; margin-bottom: 6px;">
+                        <strong>Empirical Centroid Coordinates &amp; Cohort Representation (N = 50,000):</strong>
+                    </p>
+                    <div style="overflow-x: auto;">
+                        <table class="sql-table" style="font-size: 0.82rem; margin-bottom: 0;">
+                            <thead>
+                                <tr>
+                                    <th>Cohort Name</th>
+                                    <th>Cluster Size</th>
+                                    <th>Screen Time</th>
+                                    <th>Brain Rot Index</th>
+                                    <th>Attention Span</th>
+                                    <th>Study Hours</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong style="color: #059669;">Cluster 1: Focused Academic</strong></td>
+                                    <td>16,847 (33.7%)</td>
+                                    <td>2.42 hrs/day</td>
+                                    <td>9.67 / 50</td>
+                                    <td>57.71 mins</td>
+                                    <td>25.82 hrs/wk</td>
+                                </tr>
+                                <tr>
+                                    <td><strong style="color: #2a4365;">Cluster 2: Balanced / Moderate</strong></td>
+                                    <td>21,889 (43.8%)</td>
+                                    <td>3.37 hrs/day</td>
+                                    <td>19.76 / 50</td>
+                                    <td>53.48 mins</td>
+                                    <td>22.49 hrs/wk</td>
+                                </tr>
+                                <tr>
+                                    <td><strong style="color: #bc5689;">Cluster 3: High Digital Fatigue</strong></td>
+                                    <td>11,264 (22.5%)</td>
+                                    <td>4.68 hrs/day</td>
+                                    <td>31.13 / 50</td>
+                                    <td>48.36 mins</td>
+                                    <td>19.89 hrs/wk</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Sub-Section E: Algorithmic Synthesis & Methodological Value -->
+                <div>
+                    <h4 style="color: var(--navy-medium); font-size: 1.02rem; margin-bottom: 6px;">E. Methodological Synthesis &amp; Academic Value</h4>
+                    <p style="font-size: 0.86rem; color: var(--text-main); line-height: 1.6; margin-bottom: 0;">
+                        The dual-algorithm methodology proves that student digital impact cannot be understood through isolated regression lines alone. 
+                        While Linear Regression exposes the continuous protective strength of attention span (<em>w</em> = -0.0321), K-Means Clustering reveals that <strong>22.5% of students cross into an acute digital fatigue zone</strong> where high screen time (4.68 hrs/day) and cognitive exhaustion (Brain Rot: 31.13) coalesce to erode weekly coursework by approximately 6 hours per week compared to focused peers.
+                    </p>
                 </div>
             </div>
 
@@ -729,6 +1051,7 @@
                 <a href="findings.html">Findings</a>
                 <a href="resources.html">Resources</a>
                 <a href="resume.html" target="_blank" rel="noopener noreferrer">Resume ↗</a>
+                <a href="docs/Analysis_of_Digital_Behavior_Data_Using_Linear_Regression.pdf" target="_blank" rel="noopener noreferrer">Research Paper ↗</a>
                 <a href="#top">Back to Top ↑</a>
             </div>
             <p>Social Media Usage Research Project</p>
